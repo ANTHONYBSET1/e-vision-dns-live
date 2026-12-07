@@ -66,8 +66,8 @@
     },
     {
       "id": "rtvs",
-      "name": "RTVS",
-      "host": "http://rtvs.me:80",
+      "name": "Magic TV",
+      "host": "http://magic-tv.live",
       "active": true,
       "priority": 10
     }
